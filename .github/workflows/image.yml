@@ -18,6 +18,7 @@ on:
 
 jobs:
   image:
+    if: vars.IMAGE_PUSH_ENABLED == 'true'
     uses: pleme-io/substrate/.github/workflows/image-push.yml@main
     with:
       imageAttr: image
